@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  =============================================================================
+  HIGH AGENCY: A FIELD GUIDE FOR YOUNG INVENTORS, EXPLORERS & PROBLEM SOLVERS
+  Dimensions: 18 in x 24 in (3:4 Aspect Ratio · 1800 x 2400 Coordinate Grid)
+  Print Scale: 5400 x 7200 px @ 300 DPI | Safe Print Margin: 0.75 in (75 units)
+  Adapted for kids from "High Agency in 30 Minutes" by George Mack (highagency.com)
+  Created for poidh.xyz Base Bounty #1583 · Free Public Print & Editable SVG Edition
+  =============================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1800 2400"
+     width="18in"
+     height="24in"
+     role="img"
+     aria-labelledby="posterTitle posterDesc">
+  <title id="posterTitle">High Agency — A Bedroom Field Guide for Kids (18x24 Print Poster)</title>
+  <desc id="posterDesc">An illustrated 18x24 inch print poster adapting George Mack's High Agency in 30 Minutes for kids: Think Clearly, Start Right Now, Kindly Disagree, Happen to Life, The Physics Test, The 3 Big Secrets, and Low-Agency Traps &amp; Escape Hatches.</desc>
+
+  <defs>
+    <style type="text/css">
+      @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Space+Grotesk:wght@600;700&amp;display=swap');
+
+      .f-display { font-family: 'Fraunces', Georgia, 'Times New Roman', serif; font-weight: 900; }
+      .f-serif-b { font-family: 'Fraunces', Georgia, 'Times New Roman', serif; font-weight: 800; }
+      .f-sans    { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-weight: 500; }
+      .f-sans-sb { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-weight: 600; }
+      .f-sans-b  { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-weight: 700; }
+      .f-sans-xb { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-weight: 800; }
+      .f-label   { font-family: 'Space Grotesk', 'Trebuchet MS', Arial, sans-serif; font-weight: 700; letter-spacing: 0.06em; }
+    </style>
+
+    <!-- Subtle archival risograph dot pattern -->
+    <pattern id="paperDots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#182232" fill-opacity="0.045"/>
+      <circle cx="16" cy="16" r="0.8" fill="#E04F33" fill-opacity="0.035"/>
+    </pattern>
+
+    <!-- Blueprint grid pattern for The Physics Test -->
+    <pattern id="blueprintGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1F5EFF" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+
+    <!-- Reusable 4-point explorer star -->
+    <g id="sparkStar">
+      <path d="M 0,-12 C 2,-3 3,-2 12,0 C 3,2 2,3 0,12 C -2,3 -3,2 -12,0 C -3,-2 -2,-3 0,-12 Z"/>
+    </g>
+
+    <!-- Corner registration mark inside safe frame -->
+    <g id="cornerReg">
+      <circle cx="0" cy="0" r="8" fill="#FBF6EC" stroke="#182232" stroke-width="2"/>
+      <line x1="-13" y1="0" x2="13" y2="0" stroke="#182232" stroke-width="1.8"/>
+      <line x1="0" y1="-13" x2="0" y2="13" stroke="#182232" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="3" fill="#E04F33"/>
+    </g>
+  </defs>
+
+  <!-- ===================================================================== -->
+  <!-- PAPER GROUND & ARCHIVAL FIELD-GUIDE FRAME (0.75" = 75px Safe Margin)  -->
+  <!-- ===================================================================== -->
+  <rect id="paperGround" x="0" y="0" width="1800" height="2400" fill="#FBF6EC"/>
+  <rect x="0" y="0" width="1800" height="2400" fill="url(#paperDots)"/>
+
+  <!-- Warm interior field tint -->
+  <rect x="75" y="75" width="1650" height="2250" rx="10" fill="#FBF6EC" stroke="#182232" stroke-width="5"/>
+  <rect x="91" y="91" width="1618" height="2218" rx="6" fill="none" stroke="#182232" stroke-width="1.8"/>
+
+  <!-- Corner Explorer Registration Targets -->
+  <use href="#cornerReg" x="91" y="91"/>
+  <use href="#cornerReg" x="1709" y="91"/>
+  <use href="#cornerReg" x="91" y="2309"/>
+  <use href="#cornerReg" x="1709" y="2309"/>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 0: MASTHEAD & EXPLORER EMBLEMS (y = 110 .. 392)                  -->
+  <!-- ===================================================================== -->
+  <g id="masthead">
+    <!-- Top metadata bar -->
+    <text x="115" y="136" class="f-label" font-size="16" fill="#147A68">FIELD GUIDE NO. 01 · FOR YOUNG INVENTORS, EXPLORERS &amp; PROBLEM SOLVERS</text>
+    <text x="1685" y="136" text-anchor="end" class="f-label" font-size="16" fill="#E04F33">BEDROOM &amp; WORKBENCH EDITION · AGES 7–99</text>
+    <line x1="111" y1="152" x2="1689" y2="152" stroke="#182232" stroke-width="2"/>
+
+    <!-- LEFT EMBLEM: The Inventor's Compass-Lightbulb & Glider Seal (cx=222, cy=272) -->
+    <g transform="translate(222, 272)">
+      <!-- Risograph offset circle -->
+      <circle cx="5" cy="5" r="92" fill="#F2B705" fill-opacity="0.35"/>
+      <circle cx="0" cy="0" r="92" fill="#FFFDF8" stroke="#182232" stroke-width="3.5"/>
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#147A68" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <!-- Sunburst rays -->
+      <g stroke="#F2B705" stroke-width="3" stroke-linecap="round">
+        <line x1="0" y1="-68" x2="0" y2="-56"/>
+        <line x1="48" y1="-48" x2="39" y2="-39"/>
+        <line x1="-48" y1="-48" x2="-39" y2="-39"/>
+        <line x1="66" y1="-6" x2="54" y2="-6"/>
+        <line x1="-66" y1="-6" x2="-54" y2="-6"/>
+      </g>
+      <!-- Lightbulb globe -->
+      <path d="M -32,-12 C -32,-34 -18,-48 0,-48 C 18,-48 32,-34 32,-12 C 32,4 18,14 15,28 L -15,28 C -18,14 -32,4 -32,-12 Z"
+            fill="#F2B705" stroke="#182232" stroke-width="3.2"/>
+      <!-- Compass rose inside bulb -->
+      <polygon points="0,-34 7,-12 28,-12 9,-2 0,18 -9,-2 -28,-12 -7,-12" fill="#FFFDF8" stroke="#182232" stroke-width="2"/>
+      <circle cx="0" cy="-10" r="4.5" fill="#E04F33"/>
+      <!-- Bulb screw base -->
+      <rect x="-15" y="28" width="30" height="8" rx="3" fill="#1F5EFF" stroke="#182232" stroke-width="2.5"/>
+      <rect x="-12" y="36" width="24" height="8" rx="3" fill="#1F5EFF" stroke="#182232" stroke-width="2.5"/>
+      <path d="M -7,44 Q 0,53 7,44" fill="#E04F33" stroke="#182232" stroke-width="2.5"/>
+      <!-- Paper Glider orbiting top-right -->
+      <g transform="translate(46, -42) rotate(-18)">
+        <polygon points="-18,4 22,-8 -4,14" fill="#E04F33" stroke="#182232" stroke-width="2.2" stroke-linejoin="round"/>
+        <polygon points="-18,4 22,-8 -8,-4" fill="#FFFDF8" stroke="#182232" stroke-width="2.2" stroke-linejoin="round"/>
+      </g>
+      <!-- Curved bottom ribbon -->
+      <rect x="-74" y="54" width="148" height="24" rx="12" fill="#182232"/>
+      <text x="0" y="71" text-anchor="middle" class="f-label" font-size="12.5" fill="#F2B705">CURIOUS + BRAVE</text>
+    </g>
+
+    <!-- CENTER TITLE LOCKUP (x = 345 .. 1455, centered at x = 900) -->
+    <g text-anchor="middle">
+      <rect x="650" y="162" width="500" height="32" rx="16" fill="#1F5EFF"/>
+      <text x="900" y="184" class="f-label" font-size="15.5" fill="#FFFDF8">THE KID'S SUPERPOWER HANDBOOK TO</text>
+
+      <!-- Risograph shadow behind HIGH AGENCY -->
+      <text x="905" y="295" class="f-display" font-size="104" letter-spacing="0.01em" fill="#F2B705">HIGH AGENCY</text>
+      <text x="900" y="290" class="f-display" font-size="104" letter-spacing="0.01em" fill="#182232">HIGH AGENCY</text>
+
+      <text x="900" y="341" class="f-sans-b" font-size="21.5" fill="#182232">
+        How to think for yourself, test bold ideas, and solve "impossible" puzzles
+      </text>
+      <text x="900" y="370" class="f-sans-sb" font-size="18.5" fill="#33435B">
+        without waiting around for grown-ups or permission!
+      </text>
+    </g>
+
+    <!-- RIGHT EMBLEM: Moon (1969) Before Suitcase Wheels (1970) Stamp (cx=1578, cy=272) -->
+    <g transform="translate(1578, 272)">
+      <circle cx="5" cy="5" r="92" fill="#1F5EFF" fill-opacity="0.22"/>
+      <circle cx="0" cy="0" r="92" fill="#FFFDF8" stroke="#182232" stroke-width="3.5"/>
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#E04F33" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+      <!-- Left mini Moon 1969 -->
+      <circle cx="-38" cy="-30" r="20" fill="#F2B705" stroke="#182232" stroke-width="2.5"/>
+      <circle cx="-30" cy="-35" r="14" fill="#FFFDF8"/>
+      <text x="-38" y="6" text-anchor="middle" class="f-label" font-size="13" fill="#182232">1969</text>
+
+      <!-- Arrow -->
+      <path d="M -11,-24 L 9,-24" stroke="#182232" stroke-width="2.5" stroke-linecap="round"/>
+      <polygon points="13,-24 5,-29 5,-19" fill="#182232"/>
+
+      <!-- Right Wheeled Suitcase 1970 -->
+      <rect x="19" y="-45" width="38" height="27" rx="5" fill="#147A68" stroke="#182232" stroke-width="2.5"/>
+      <path d="M 30,-45 L 30,-53 L 46,-53 L 46,-45" fill="none" stroke="#182232" stroke-width="2.5"/>
+      <circle cx="27" cy="-14" r="5.5" fill="#E04F33" stroke="#182232" stroke-width="2.2"/>
+      <circle cx="49" cy="-14" r="5.5" fill="#E04F33" stroke="#182232" stroke-width="2.2"/>
+      <text x="38" y="6" text-anchor="middle" class="f-label" font-size="13" fill="#E04F33">1970</text>
+
+      <!-- Caption inside bottom of stamp -->
+      <text x="0" y="28" text-anchor="middle" class="f-sans-b" font-size="12.5" fill="#33435B">Moon landing FIRST,</text>
+      <text x="0" y="44" text-anchor="middle" class="f-sans-b" font-size="12.5" fill="#33435B">wheeled bags AFTER!</text>
+      <rect x="-74" y="54" width="148" height="24" rx="12" fill="#E04F33"/>
+      <text x="0" y="71" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">QUESTION HABITS!</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 1: PILLAR 1 — THE 3 HIGH-AGENCY SUPERPOWERS (y = 404 .. 870)     -->
+  <!-- ===================================================================== -->
+  <g id="pillar1">
+    <!-- Section Header Bar -->
+    <rect x="111" y="404" width="1578" height="52" rx="8" fill="#182232"/>
+    <rect x="125" y="414" width="215" height="32" rx="6" fill="#F2B705"/>
+    <text x="232.5" y="435.5" text-anchor="middle" class="f-label" font-size="15" fill="#182232">PILLAR 01 · THE TRIAD</text>
+    <text x="360" y="437" class="f-serif-b" font-size="25" fill="#FFFDF8">THE 3 HIGH-AGENCY SUPERPOWERS</text>
+    <text x="1669" y="436" text-anchor="end" class="f-sans-sb" font-size="16.5" fill="#F2E9D8">Like a tricycle: you need ALL 3 wheels rolling together!</text>
+
+    <!-- CARD 1.1: THINK CLEARLY (x = 111 .. 613, y = 472 .. 868) -->
+    <g id="cardThinkClearly">
+      <rect x="117" y="478" width="502" height="392" rx="12" fill="#182232"/>
+      <rect x="111" y="472" width="502" height="392" rx="12" fill="#FFFDF8" stroke="#182232" stroke-width="3.2"/>
+      <!-- Top color header strip -->
+      <path d="M 113,484 Q 113,474 123,474 L 601,474 Q 611,474 611,484 L 611,520 L 113,520 Z" fill="#1F5EFF"/>
+      <text x="135" y="503" class="f-label" font-size="15" fill="#FFFDF8">WHEEL 01 · CLEAR THINKING</text>
+      <text x="590" y="503" text-anchor="end" class="f-label" font-size="14" fill="#FEF7DC">FIRST PRINCIPLES</text>
+      <line x1="111" y1="520" x2="613" y2="520" stroke="#182232" stroke-width="2.8"/>
+
+      <!-- Illustration area (y = 532 .. 658) -->
+      <rect x="135" y="534" width="454" height="122" rx="8" fill="#E8F0FF" stroke="#182232" stroke-width="2"/>
+      <!-- Left: Fuzzy grey cloud ("They say...") -->
+      <g transform="translate(215, 596)">
+        <path d="M -52,18 C -66,18 -72,2 -60,-8 C -64,-24 -44,-34 -28,-24 C -16,-38 12,-36 20,-20 C 36,-22 48,-6 40,10 C 46,22 32,30 18,26 L -48,26 Z"
+              fill="#D5DFEE" stroke="#33435B" stroke-width="2.2" stroke-dasharray="4 3"/>
+        <path d="M -38,-4 Q -18,-22 -4,4 Q 10,22 22,-8 Q -6,-18 -26,12" fill="none" stroke="#5A6B82" stroke-width="2"/>
+        <text x="-8" y="42" text-anchor="middle" class="f-sans-b" font-size="12.5" fill="#5A6B82">"They say..."</text>
+      </g>
+      <!-- Arrow through magnifying glass -->
+      <path d="M 278,595 L 332,595" stroke="#182232" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="338,595 326,588 326,602" fill="#182232"/>
+      <!-- Magnifying Glass -->
+      <g transform="translate(362, 588)">
+        <line x1="18" y1="18" x2="40" y2="40" stroke="#E04F33" stroke-width="9" stroke-linecap="round"/>
+        <line x1="18" y1="18" x2="40" y2="40" stroke="#182232" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="28" fill="#FFFDF8" stroke="#182232" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="21" fill="#FEF7DC" stroke="#1F5EFF" stroke-width="2"/>
+        <text x="0" y="8" text-anchor="middle" class="f-display" font-size="24" fill="#182232">?</text>
+      </g>
+      <!-- Right: 3 Crisp Truth Blocks -->
+      <g transform="translate(465, 554)">
+        <rect x="0" y="0" width="96" height="24" rx="4" fill="#F2B705" stroke="#182232" stroke-width="2.2"/>
+        <text x="48" y="17" text-anchor="middle" class="f-label" font-size="12" fill="#182232">FACT #1</text>
+        <rect x="0" y="30" width="96" height="24" rx="4" fill="#147A68" stroke="#182232" stroke-width="2.2"/>
+        <text x="48" y="47" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">FACT #2</text>
+        <rect x="0" y="60" width="96" height="24" rx="4" fill="#E04F33" stroke="#182232" stroke-width="2.2"/>
+        <text x="48" y="77" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">STEP #1</text>
+      </g>
+
+      <!-- Card Text -->
+      <text x="135" y="694" class="f-serif-b" font-size="30" fill="#182232">1. Think Clearly</text>
+      <text x="135" y="724" class="f-sans-xb" font-size="18.5" fill="#1F5EFF">Ask: "What is ACTUALLY true here?"</text>
+      <text x="135" y="754" class="f-sans" font-size="16.5" fill="#33435B">Don't let fuzzy thoughts bounce around your head.</text>
+      <text x="135" y="778" class="f-sans" font-size="16.5" fill="#33435B">Write the puzzle on paper in simple words, draw</text>
+      <text x="135" y="802" class="f-sans" font-size="16.5" fill="#33435B">a diagram, and check the real facts for yourself.</text>
+
+      <!-- Action Pill -->
+      <rect x="135" y="818" width="454" height="34" rx="7" fill="#F2E9D8" stroke="#182232" stroke-width="1.8"/>
+      <text x="362" y="840" text-anchor="middle" class="f-sans-b" font-size="14.5" fill="#182232">POWER QUESTION: "Can I explain this to a 7-year-old?"</text>
+    </g>
+
+    <!-- CARD 1.2: START RIGHT NOW (x = 649 .. 1151, y = 472 .. 868) -->
+    <g id="cardStartNow">
+      <rect x="655" y="478" width="502" height="392" rx="12" fill="#182232"/>
+      <rect x="649" y="472" width="502" height="392" rx="12" fill="#FFFDF8" stroke="#182232" stroke-width="3.2"/>
+      <path d="M 651,484 Q 651,474 661,474 L 1139,474 Q 1149,474 1149,484 L 1149,520 L 651,520 Z" fill="#E04F33"/>
+      <text x="673" y="503" class="f-label" font-size="15" fill="#FFFDF8">WHEEL 02 · BIAS TO ACTION</text>
+      <text x="1128" y="503" text-anchor="end" class="f-label" font-size="14" fill="#FEF7DC">TINY EXPERIMENTS</text>
+      <line x1="649" y1="520" x2="1151" y2="520" stroke="#182232" stroke-width="2.8"/>
+
+      <!-- Illustration area (y = 534 .. 656) -->
+      <rect x="673" y="534" width="454" height="122" rx="8" fill="#FDECE8" stroke="#182232" stroke-width="2"/>
+      <!-- 10-Min Stopwatch -->
+      <g transform="translate(758, 598)">
+        <rect x="-10" y="-48" width="20" height="8" rx="2" fill="#182232"/>
+        <line x1="0" y1="-40" x2="0" y2="-34" stroke="#182232" stroke-width="4"/>
+        <circle cx="24" cy="-30" r="6" fill="#E04F33" stroke="#182232" stroke-width="2"/>
+        <circle cx="0" cy="0" r="36" fill="#FFFDF8" stroke="#182232" stroke-width="3.2"/>
+        <!-- 10-minute highlighted wedge -->
+        <path d="M 0,0 L 0,-30 A 30,30 0 0,1 26,-15 Z" fill="#F2B705"/>
+        <line x1="0" y1="0" x2="0" y2="-26" stroke="#182232" stroke-width="2.8" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="21" y2="-12" stroke="#E04F33" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="4" fill="#182232"/>
+        <text x="0" y="21" text-anchor="middle" class="f-label" font-size="11.5" fill="#182232">10 MIN</text>
+      </g>
+      <!-- Dashed Launch Arc -->
+      <path d="M 812,622 Q 905,542 998,582" fill="none" stroke="#E04F33" stroke-width="3" stroke-dasharray="7 5"/>
+      <!-- Cardboard Glider / Prototype Launching -->
+      <g transform="translate(1032, 586) rotate(-14)">
+        <polygon points="-48,8 44,-14 -8,24" fill="#F2B705" stroke="#182232" stroke-width="2.6" stroke-linejoin="round"/>
+        <polygon points="-48,8 44,-14 -16,-8" fill="#FFFDF8" stroke="#182232" stroke-width="2.6" stroke-linejoin="round"/>
+        <rect x="-24" y="2" width="38" height="14" rx="4" fill="#1F5EFF" stroke="#182232" stroke-width="2"/>
+        <text x="-5" y="13" text-anchor="middle" class="f-label" font-size="9.5" fill="#FFFDF8">TEST #1</text>
+      </g>
+      <text x="942" y="640" text-anchor="middle" class="f-sans-b" font-size="13" fill="#182232">Real-world test &gt; 100 hours of guessing!</text>
+
+      <!-- Card Text -->
+      <text x="673" y="694" class="f-serif-b" font-size="30" fill="#182232">2. Start Right Now</text>
+      <text x="673" y="724" class="f-sans-xb" font-size="18.5" fill="#E04F33">Run a 10-minute experiment today!</text>
+      <text x="673" y="754" class="f-sans" font-size="16.5" fill="#33435B">You don't learn to ride a bike by staring at a</text>
+      <text x="673" y="778" class="f-sans" font-size="16.5" fill="#33435B">manual. Build a rough version 1 out of cardboard,</text>
+      <text x="673" y="802" class="f-sans" font-size="16.5" fill="#33435B">code, or paper and test what happens in real life.</text>
+
+      <!-- Action Pill -->
+      <rect x="673" y="818" width="454" height="34" rx="7" fill="#F2E9D8" stroke="#182232" stroke-width="1.8"/>
+      <text x="900" y="840" text-anchor="middle" class="f-sans-b" font-size="14.5" fill="#182232">POWER QUESTION: "What tiny test can I try in 10 minutes?"</text>
+    </g>
+
+    <!-- CARD 1.3: KINDLY DISAGREE (x = 1187 .. 1689, y = 472 .. 868) -->
+    <g id="cardKindlyDisagree">
+      <rect x="1193" y="478" width="502" height="392" rx="12" fill="#182232"/>
+      <rect x="1187" y="472" width="502" height="392" rx="12" fill="#FFFDF8" stroke="#182232" stroke-width="3.2"/>
+      <path d="M 1189,484 Q 1189,474 1199,474 L 1677,474 Q 1687,474 1687,484 L 1687,520 L 1189,520 Z" fill="#147A68"/>
+      <text x="1211" y="503" class="f-label" font-size="15" fill="#FFFDF8">WHEEL 03 · BRAVE ORIGINALITY</text>
+      <text x="1666" y="503" text-anchor="end" class="f-label" font-size="14" fill="#FEF7DC">SWIM UPSTREAM</text>
+      <line x1="1187" y1="520" x2="1689" y2="520" stroke="#182232" stroke-width="2.8"/>
+
+      <!-- Illustration area (y = 534 .. 656) -->
+      <rect x="1211" y="534" width="454" height="122" rx="8" fill="#E4F4F0" stroke="#182232" stroke-width="2"/>
+      <!-- Left two grey heavy luggages -->
+      <g transform="translate(1254, 586)">
+        <rect x="0" y="0" width="46" height="34" rx="4" fill="#C9D3DF" stroke="#5A6B82" stroke-width="2.2"/>
+        <path d="M 15,0 L 15,-8 L 31,-8 L 31,0" fill="none" stroke="#5A6B82" stroke-width="2.2"/>
+        <rect x="58" y="0" width="46" height="34" rx="4" fill="#C9D3DF" stroke="#5A6B82" stroke-width="2.2"/>
+        <path d="M 73,0 L 73,-8 L 89,-8 L 89,0" fill="none" stroke="#5A6B82" stroke-width="2.2"/>
+        <text x="52" y="52" text-anchor="middle" class="f-sans-b" font-size="12" fill="#5A6B82">Heavy &amp; slow</text>
+      </g>
+      <!-- Zooming Suitcase on Wheels! -->
+      <g transform="translate(1485, 566)">
+        <!-- Speed lines -->
+        <line x1="-68" y1="16" x2="-38" y2="16" stroke="#E04F33" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-80" y1="30" x2="-42" y2="30" stroke="#1F5EFF" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-64" y1="44" x2="-36" y2="44" stroke="#F2B705" stroke-width="3" stroke-linecap="round"/>
+        <!-- Suitcase body -->
+        <rect x="-26" y="0" width="84" height="54" rx="8" fill="#F2B705" stroke="#182232" stroke-width="3"/>
+        <rect x="-8" y="0" width="12" height="54" fill="#E04F33" stroke="#182232" stroke-width="2"/>
+        <rect x="28" y="0" width="12" height="54" fill="#E04F33" stroke="#182232" stroke-width="2"/>
+        <!-- Telescoping handle -->
+        <path d="M 4,-14 L 28,-14 M 8,-14 L 8,0 M 24,-14 L 24,0" stroke="#182232" stroke-width="3" stroke-linecap="round"/>
+        <!-- Big Wheels -->
+        <circle cx="-6" cy="61" r="10" fill="#1F5EFF" stroke="#182232" stroke-width="2.8"/>
+        <circle cx="-6" cy="61" r="3.5" fill="#FFFDF8"/>
+        <circle cx="38" cy="61" r="10" fill="#1F5EFF" stroke="#182232" stroke-width="2.8"/>
+        <circle cx="38" cy="61" r="3.5" fill="#FFFDF8"/>
+        <use href="#sparkStar" x="76" y="14" fill="#E04F33"/>
+      </g>
+
+      <!-- Card Text -->
+      <text x="1211" y="694" class="f-serif-b" font-size="30" fill="#182232">3. Kindly Disagree</text>
+      <text x="1211" y="724" class="f-sans-xb" font-size="18.5" fill="#147A68">Put wheels on your suitcase anyway!</text>
+      <text x="1211" y="754" class="f-sans" font-size="16.5" fill="#33435B">Being independent doesn't mean being rude. Be</text>
+      <text x="1211" y="778" class="f-sans" font-size="16.5" fill="#33435B">warm and respectful — AND brave enough to try a</text>
+      <text x="1211" y="802" class="f-sans" font-size="16.5" fill="#33435B">better idea even when kids shrug or say "weird!"</text>
+
+      <!-- Action Pill -->
+      <rect x="1211" y="818" width="454" height="34" rx="7" fill="#F2E9D8" stroke="#182232" stroke-width="1.8"/>
+      <text x="1438" y="840" text-anchor="middle" class="f-sans-b" font-size="14.5" fill="#182232">POWER QUESTION: "What if the crowd has this backwards?"</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 2: PILLAR 2 (HAPPEN TO LIFE) + PILLAR 3 (THE PHYSICS TEST)       -->
+  <!--         y = 890 .. 1344                                               -->
+  <!-- ===================================================================== -->
+  <g id="band2">
+    <!-- LEFT PANEL: PILLAR 02 — HAPPEN TO LIFE (x = 111 .. 882, y = 890 .. 1344) -->
+    <g id="pillar2HappenToLife">
+      <rect x="117" y="896" width="771" height="454" rx="14" fill="#E04F33"/>
+      <rect x="111" y="890" width="771" height="454" rx="14" fill="#182232" stroke="#182232" stroke-width="3.2"/>
+
+      <!-- Header Strip -->
+      <rect x="137" y="914" width="242" height="30" rx="6" fill="#F2B705"/>
+      <text x="258" y="934.5" text-anchor="middle" class="f-label" font-size="14" fill="#182232">PILLAR 02 · CAPTAIN'S CODE</text>
+      <text x="854" y="935" text-anchor="end" class="f-label" font-size="13.5" fill="#F2B705">STEER YOUR OWN SHIP</text>
+
+      <text x="137" y="990" class="f-display" font-size="48" fill="#FFFDF8">HAPPEN TO LIFE!</text>
+      <text x="137" y="1020" class="f-sans-b" font-size="18.5" fill="#F2B705">Don't sit in the passenger seat waiting for life to happen to you.</text>
+
+      <!-- Left Illustration: Ship's Helm + Inventor's Wrench + Ocean Waves (cx=268, cy=1148) -->
+      <g transform="translate(268, 1144)">
+        <circle cx="0" cy="0" r="102" fill="#223148" stroke="#F2B705" stroke-width="2.5"/>
+        <!-- Spokes of Ship Wheel -->
+        <g stroke="#F2B705" stroke-width="6" stroke-linecap="round">
+          <line x1="0" y1="-84" x2="0" y2="84"/>
+          <line x1="-84" y1="0" x2="84" y2="0"/>
+          <line x1="-59" y1="-59" x2="59" y2="59"/>
+          <line x1="-59" y1="59" x2="59" y2="-59"/>
+        </g>
+        <!-- Outer & inner brass wheel rings -->
+        <circle cx="0" cy="0" r="64" fill="#182232" stroke="#F2B705" stroke-width="9"/>
+        <circle cx="0" cy="0" r="64" fill="none" stroke="#182232" stroke-width="2"/>
+        <!-- Soaring Wilbur Glider inside wheel -->
+        <polygon points="-38,6 38,-18 -4,18" fill="#E04F33" stroke="#FFFDF8" stroke-width="2" stroke-linejoin="round"/>
+        <polygon points="-38,6 38,-18 -14,-8" fill="#FFFDF8" stroke="#182232" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="0" cy="0" r="13" fill="#E04F33" stroke="#FFFDF8" stroke-width="2.5"/>
+        <!-- Waves at bottom of medallion -->
+        <path d="M -82,58 Q -55,44 -28,58 T 28,58 T 82,58" fill="none" stroke="#147A68" stroke-width="5" stroke-linecap="round"/>
+        <path d="M -70,74 Q -42,60 -14,74 T 42,74 T 72,74" fill="none" stroke="#1F5EFF" stroke-width="4.5" stroke-linecap="round"/>
+        <use href="#sparkStar" x="66" y="-66" fill="#FFFDF8"/>
+      </g>
+
+      <!-- Right Copy Block inside Happen To Life (x = 394 .. 856) -->
+      <g>
+        <!-- Passenger vs Captain comparison boxes -->
+        <rect x="394" y="1044" width="460" height="84" rx="8" fill="#24334A" stroke="#5A6B82" stroke-width="1.8"/>
+        <text x="414" y="1071" class="f-label" font-size="13.5" fill="#F2E9D8">DRIFTING MODE (LOW AGENCY)</text>
+        <text x="414" y="1095" class="f-sans" font-size="15.5" fill="#D5DFEE">"I'm bored." · "Nobody taught me how." ·</text>
+        <text x="414" y="1116" class="f-sans" font-size="15.5" fill="#D5DFEE">Stopping the second someone says "That's hard."</text>
+
+        <rect x="394" y="1142" width="460" height="114" rx="8" fill="#147A68" stroke="#F2B705" stroke-width="2.2"/>
+        <text x="414" y="1169" class="f-label" font-size="13.5" fill="#F2B705">INVENTOR MODE (HIGH AGENCY)</text>
+        <text x="414" y="1194" class="f-sans-sb" font-size="15.5" fill="#FFFDF8">Wilbur &amp; Orville Wright had zero plane manuals.</text>
+        <text x="414" y="1217" class="f-sans-sb" font-size="15.5" fill="#FFFDF8">They watched birds, built 200 mini wing shapes</text>
+        <text x="414" y="1240" class="f-sans-sb" font-size="15.5" fill="#FFFDF8">in a homemade wind box, and invented flight!</text>
+      </g>
+
+      <!-- Bottom Goldenrod Banner -->
+      <rect x="137" y="1276" width="717" height="44" rx="8" fill="#F2B705"/>
+      <text x="495.5" y="1304" text-anchor="middle" class="f-sans-xb" font-size="16" fill="#182232">
+        SECRET MOVE: When told "No way," start a 2nd voice: "How COULD we build it?"
+      </text>
+    </g>
+
+    <!-- RIGHT PANEL: PILLAR 03 — THE PHYSICS TEST (x = 918 .. 1689, y = 890 .. 1344) -->
+    <g id="pillar3PhysicsTest">
+      <rect x="924" y="896" width="771" height="454" rx="14" fill="#182232"/>
+      <rect x="918" y="890" width="771" height="454" rx="14" fill="#FFFDF8" stroke="#182232" stroke-width="3.2"/>
+      <rect x="922" y="894" width="763" height="446" rx="11" fill="url(#blueprintGrid)"/>
+
+      <!-- Header Strip -->
+      <rect x="944" y="914" width="236" height="30" rx="6" fill="#1F5EFF"/>
+      <text x="1062" y="934.5" text-anchor="middle" class="f-label" font-size="14" fill="#FFFDF8">PILLAR 03 · REALITY FILTER</text>
+      <text x="1661" y="935" text-anchor="end" class="f-label" font-size="13.5" fill="#1F5EFF">THE ONLY REAL WALL</text>
+
+      <text x="944" y="990" class="f-display" font-size="48" fill="#182232">THE PHYSICS TEST</text>
+      <text x="944" y="1020" class="f-sans-b" font-size="18" fill="#33435B">Stuck on a big problem? Run it through this 5-second science check:</text>
+
+      <!-- Flowchart Diagram (y = 1040 .. 1258) -->
+      <!-- Top Question Box -->
+      <rect x="944" y="1042" width="717" height="74" rx="10" fill="#1F5EFF" stroke="#182232" stroke-width="3"/>
+      <!-- Falling Apple Icon on left of box -->
+      <g transform="translate(990, 1081)">
+        <circle cx="0" cy="3" r="19" fill="#E04F33" stroke="#182232" stroke-width="2.5"/>
+        <path d="M 0,-16 Q 4,-25 11,-23" fill="none" stroke="#FFFDF8" stroke-width="2.5" stroke-linecap="round"/>
+        <ellipse cx="9" cy="-19" rx="7" ry="4" transform="rotate(-22 9 -19)" fill="#F2B705" stroke="#182232" stroke-width="1.8"/>
+      </g>
+      <text x="1320" y="1074" text-anchor="middle" class="f-sans-xb" font-size="20.5" fill="#FFFDF8">"DOES THIS BREAK GRAVITY OR</text>
+      <text x="1320" y="1101" text-anchor="middle" class="f-sans-xb" font-size="20.5" fill="#F2B705">THE LAWS OF PHYSICS?"</text>
+
+      <!-- Branch connectors -->
+      <path d="M 1125,1116 L 1125,1148" stroke="#182232" stroke-width="3"/>
+      <polygon points="1125,1154 1118,1143 1132,1143" fill="#182232"/>
+
+      <path d="M 1475,1116 L 1475,1148" stroke="#182232" stroke-width="3"/>
+      <polygon points="1475,1154 1468,1143 1482,1143" fill="#182232"/>
+
+      <!-- Left Branch: YES (Small, playful) -->
+      <rect x="944" y="1156" width="320" height="102" rx="10" fill="#F2E9D8" stroke="#182232" stroke-width="2.5"/>
+      <rect x="960" y="1168" width="66" height="24" rx="5" fill="#5A6B82"/>
+      <text x="993" y="1185" text-anchor="middle" class="f-label" font-size="13" fill="#FFFDF8">IF YES</text>
+      <text x="1038" y="1186" class="f-sans-b" font-size="14.5" fill="#33435B">Time-travel to Tuesday?</text>
+      <text x="960" y="1214" class="f-sans" font-size="14.5" fill="#33435B">Flapping bare arms to Mars?</text>
+      <text x="960" y="1238" class="f-sans-b" font-size="14.5" fill="#182232">Pick a physics-friendly tool!</text>
+
+      <!-- Right Branch: NO! (Big Star Winner) -->
+      <rect x="1286" y="1156" width="375" height="102" rx="10" fill="#F2B705" stroke="#182232" stroke-width="3"/>
+      <rect x="1302" y="1168" width="84" height="26" rx="5" fill="#147A68"/>
+      <text x="1344" y="1186" text-anchor="middle" class="f-label" font-size="14" fill="#FFFDF8">IF NO!</text>
+      <text x="1398" y="1187" class="f-sans-xb" font-size="16.5" fill="#182232">99.9% OF ALL PROBLEMS!</text>
+      <text x="1302" y="1216" class="f-sans-xb" font-size="17.5" fill="#182232">Then it is NOT impossible —</text>
+      <text x="1302" y="1241" class="f-sans-xb" font-size="17.5" fill="#E04F33">it's a PUZZLE with an answer!</text>
+
+      <!-- Bottom Cobalt Banner -->
+      <rect x="944" y="1276" width="717" height="44" rx="8" fill="#182232"/>
+      <text x="1302.5" y="1304" text-anchor="middle" class="f-sans-b" font-size="16" fill="#FFFDF8">
+        Learn guitar · Fix a broken gadget · Start a club — none break gravity!
+      </text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 3: PILLAR 4 — THE 3 BIG SECRETS (y = 1364 .. 1754)               -->
+  <!-- ===================================================================== -->
+  <g id="pillar4Secrets">
+    <rect x="111" y="1364" width="1578" height="52" rx="8" fill="#147A68"/>
+    <rect x="125" y="1374" width="246" height="32" rx="6" fill="#F2B705"/>
+    <text x="248" y="1395.5" text-anchor="middle" class="f-label" font-size="15" fill="#182232">PILLAR 04 · REALITY SECRETS</text>
+    <text x="390" y="1397" class="f-serif-b" font-size="25" fill="#FFFDF8">THE 3 BIG SECRETS OF GROWN-UP REALITY</text>
+    <text x="1669" y="1396" text-anchor="end" class="f-sans-sb" font-size="16.5" fill="#E4F4F0">Install these 3 lines of High-Agency code in your brain!</text>
+
+    <!-- SECRET 1: NO GROWN-UP WIZARDS (x = 111 .. 613, y = 1432 .. 1752) -->
+    <g id="secretNoAdults">
+      <rect x="117" y="1438" width="502" height="316" rx="12" fill="#182232"/>
+      <rect x="111" y="1432" width="502" height="316" rx="12" fill="#FFFDF8" stroke="#182232" stroke-width="3.2"/>
+
+      <!-- Left Medallion Icon (cx = 196, cy = 1518) -->
+      <g transform="translate(196, 1518)">
+        <circle cx="0" cy="0" r="56" fill="#FDECE8" stroke="#182232" stroke-width="2.8"/>
+        <!-- Wizard Hat tilted off -->
+        <polygon points="-32,-8 2,-46 30,-4" fill="#1F5EFF" stroke="#182232" stroke-width="2.5" stroke-linejoin="round"/>
+        <ellipse cx="-1" cy="-6" rx="36" ry="7.5" transform="rotate(6 -1 -6)" fill="#1F5EFF" stroke="#182232" stroke-width="2.5"/>
+        <circle cx="1" cy="-24" r="4.5" fill="#F2B705"/>
+        <!-- Friendly human face below hat + folded map icon -->
+        <circle cx="-10" cy="18" r="18" fill="#F2B705" stroke="#182232" stroke-width="2.4"/>
+        <circle cx="-16" cy="15" r="2.5" fill="#182232"/>
+        <circle cx="-4" cy="15" r="2.5" fill="#182232"/>
+        <path d="M -16,24 Q -10,30 -3,24" fill="none" stroke="#182232" stroke-width="2.2" stroke-linecap="round"/>
+        <!-- Crisp folded map with dotted trail + red X -->
+        <rect x="13" y="8" width="26" height="24" rx="3" fill="#FFFDF8" stroke="#182232" stroke-width="2.2"/>
+        <line x1="22" y1="8" x2="22" y2="32" stroke="#182232" stroke-width="1.4"/>
+        <path d="M 16,25 Q 25,15 34,22" fill="none" stroke="#147A68" stroke-width="2" stroke-dasharray="2.5 2"/>
+        <path d="M 31,14 L 36,19 M 36,14 L 31,19" stroke="#E04F33" stroke-width="2.2" stroke-linecap="round"/>
+      </g>
+
+      <text x="272" y="1480" class="f-label" font-size="14" fill="#E04F33">SECRET #1 · THERE ARE NO ADULTS</text>
+      <text x="272" y="1514" class="f-serif-b" font-size="27" fill="#182232">No Grown-Up</text>
+      <text x="272" y="1546" class="f-serif-b" font-size="27" fill="#182232">Wizards</text>
+
+      <line x1="135" y1="1592" x2="589" y2="1592" stroke="#F2E9D8" stroke-width="2.5"/>
+      <text x="135" y="1624" class="f-sans" font-size="16.5" fill="#33435B">There is no secret club of flawless adults</text>
+      <text x="135" y="1649" class="f-sans" font-size="16.5" fill="#33435B">who know every answer. Grown-ups are just</text>
+      <text x="135" y="1674" class="f-sans" font-size="16.5" fill="#33435B">tall kids figuring it out as they go — so</text>
+      <text x="135" y="1699" class="f-sans-b" font-size="16.5" fill="#182232">don't wait to be rescued. You can build too!</text>
+      <text x="135" y="1730" class="f-sans-xb" font-size="14.5" fill="#E04F33">HEROES ARE HUMAN · START WHERE YOU ARE</text>
+    </g>
+
+    <!-- SECRET 2: NO "NORMAL" (x = 649 .. 1151, y = 1432 .. 1752) -->
+    <g id="secretNoNormal">
+      <rect x="655" y="1438" width="502" height="316" rx="12" fill="#182232"/>
+      <rect x="649" y="1432" width="502" height="316" rx="12" fill="#FFFDF8" stroke="#182232" stroke-width="3.2"/>
+
+      <!-- Left Medallion Icon (cx = 734, cy = 1518) -->
+      <g transform="translate(734, 1518)">
+        <circle cx="0" cy="0" r="56" fill="#E8F0FF" stroke="#182232" stroke-width="2.8"/>
+        <!-- 3 Boring Grey Boxes at bottom -->
+        <rect x="-38" y="16" width="20" height="20" rx="3" fill="#C9D3DF" stroke="#5A6B82" stroke-width="2"/>
+        <rect x="-10" y="16" width="20" height="20" rx="3" fill="#C9D3DF" stroke="#5A6B82" stroke-width="2"/>
+        <rect x="18" y="16" width="20" height="20" rx="3" fill="#C9D3DF" stroke="#5A6B82" stroke-width="2"/>
+        <!-- Radiant Origami Starburst soaring above -->
+        <polygon points="0,-42 10,-16 38,-16 15,0 24,24 0,8 -24,24 -15,0 -38,-16 -10,-16"
+                 transform="translate(0, -8) scale(0.82)"
+                 fill="#F2B705" stroke="#182232" stroke-width="2.8" stroke-linejoin="round"/>
+        <circle cx="0" cy="-14" r="6" fill="#E04F33"/>
+      </g>
+
+      <text x="810" y="1480" class="f-label" font-size="14" fill="#1F5EFF">SECRET #2 · WEIRD WINS</text>
+      <text x="810" y="1514" class="f-serif-b" font-size="27" fill="#182232">There Is No</text>
+      <text x="810" y="1546" class="f-serif-b" font-size="27" fill="#182232">"Normal"</text>
+
+      <line x1="673" y1="1592" x2="1127" y2="1592" stroke="#F2E9D8" stroke-width="2.5"/>
+      <text x="673" y="1624" class="f-sans" font-size="16.5" fill="#33435B">Trying to act "normal" just makes your</text>
+      <text x="673" y="1649" class="f-sans" font-size="16.5" fill="#33435B">best ideas disappear! Weird hobbies — bugs,</text>
+      <text x="673" y="1674" class="f-sans" font-size="16.5" fill="#33435B">comics, origami, coding, rocks, magic —</text>
+      <text x="673" y="1699" class="f-sans-b" font-size="16.5" fill="#182232">are how future inventors find their spark.</text>
+      <text x="673" y="1730" class="f-sans-xb" font-size="14.5" fill="#1F5EFF">NORMAL IS FORGOTTEN · WEIRD BUILDS WORLDS</text>
+    </g>
+
+    <!-- SECRET 3: ONLY NOW (x = 1187 .. 1689, y = 1432 .. 1752) -->
+    <g id="secretOnlyNow">
+      <rect x="1193" y="1438" width="502" height="316" rx="12" fill="#182232"/>
+      <rect x="1187" y="1432" width="502" height="316" rx="12" fill="#FFFDF8" stroke="#182232" stroke-width="3.2"/>
+
+      <!-- Left Medallion Icon (cx = 1272, cy = 1518) -->
+      <g transform="translate(1272, 1518)">
+        <circle cx="0" cy="0" r="56" fill="#FEF7DC" stroke="#182232" stroke-width="2.8"/>
+        <!-- Flip Calendar DAY 1 -->
+        <rect x="-37" y="-28" width="74" height="60" rx="8" fill="#FFFDF8" stroke="#182232" stroke-width="2.8"/>
+        <path d="M -37,-10 L 37,-10" stroke="#182232" stroke-width="2.5"/>
+        <rect x="-35" y="-26" width="70" height="15" rx="5" fill="#E04F33"/>
+        <line x1="-19" y1="-35" x2="-19" y2="-22" stroke="#182232" stroke-width="4" stroke-linecap="round"/>
+        <line x1="19" y1="-35" x2="19" y2="-22" stroke="#182232" stroke-width="4" stroke-linecap="round"/>
+        <text x="0" y="17" text-anchor="middle" class="f-display" font-size="20" fill="#182232">DAY 1</text>
+      </g>
+
+      <text x="1348" y="1480" class="f-label" font-size="14" fill="#147A68">SECRET #3 · SOMEDAY IS A MYTH</text>
+      <text x="1348" y="1514" class="f-serif-b" font-size="27" fill="#182232">There Is</text>
+      <text x="1348" y="1546" class="f-serif-b" font-size="27" fill="#182232">Only NOW</text>
+
+      <line x1="1211" y1="1592" x2="1665" y2="1592" stroke="#F2E9D8" stroke-width="2.5"/>
+      <text x="1211" y="1624" class="f-sans" font-size="16.5" fill="#33435B">Yesterday is a memory and "someday" isn't</text>
+      <text x="1211" y="1649" class="f-sans" font-size="16.5" fill="#33435B">a real day of the week! Life is made of</text>
+      <text x="1211" y="1674" class="f-sans" font-size="16.5" fill="#33435B">right-nows. Today is the best Day 1 to</text>
+      <text x="1211" y="1699" class="f-sans-b" font-size="16.5" fill="#182232">draw page 1, plant the seed, or say hello!</text>
+      <text x="1211" y="1730" class="f-sans-xb" font-size="14.5" fill="#147A68">TICK TOCK · THIS MOMENT IS YOUR LAUNCHPAD</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 4: PILLAR 5 — LOW-AGENCY TRAPS & ESCAPE HATCHES (y=1772 .. 2236) -->
+  <!-- ===================================================================== -->
+  <g id="pillar5Traps">
+    <rect x="111" y="1772" width="1578" height="52" rx="8" fill="#E04F33"/>
+    <rect x="125" y="1782" width="250" height="32" rx="6" fill="#FFFDF8"/>
+    <text x="250" y="1803.5" text-anchor="middle" class="f-label" font-size="15" fill="#182232">PILLAR 05 · ESCAPE HATCHES</text>
+    <text x="394" y="1805" class="f-serif-b" font-size="25" fill="#FFFDF8">LOW-AGENCY MIND TRAPS (AND HOW TO BREAK FREE!)</text>
+    <text x="1669" y="1804" text-anchor="end" class="f-sans-b" font-size="16" fill="#FEF7DC">Mind traps have invisible walls — you hold the key!</text>
+
+    <!-- TRAP CARD A (Top-Left: x=111..882, y=1840..2028) -->
+    <g id="trapCardA">
+      <rect x="116" y="1845" width="771" height="186" rx="11" fill="#182232"/>
+      <rect x="111" y="1840" width="771" height="186" rx="11" fill="#FFFDF8" stroke="#182232" stroke-width="3"/>
+      <!-- Left Trap Zone (x=111..440) -->
+      <path d="M 113,1851 Q 113,1842 122,1842 L 436,1842 L 436,2024 L 122,2024 Q 113,2024 113,2015 Z" fill="#F2E9D8"/>
+      <rect x="131" y="1858" width="196" height="24" rx="5" fill="#5A6B82"/>
+      <text x="229" y="1875" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">TRAP 01 · COPYCAT HABIT</text>
+      <text x="131" y="1912" class="f-serif-b" font-size="21" fill="#182232">"Everyone Carries</text>
+      <text x="131" y="1938" class="f-serif-b" font-size="21" fill="#182232">Their Suitcase"</text>
+      <text x="131" y="1968" class="f-sans" font-size="14.5" fill="#33435B">Doing things the hard way</text>
+      <text x="131" y="1990" class="f-sans" font-size="14.5" fill="#33435B">just because "we always have."</text>
+
+      <!-- Center Escape Arrow Badge -->
+      <line x1="436" y1="1842" x2="436" y2="2024" stroke="#182232" stroke-width="2.5"/>
+      <circle cx="436" cy="1933" r="24" fill="#F2B705" stroke="#182232" stroke-width="2.8"/>
+      <path d="M 425,1933 L 445,1933 M 438,1925 L 447,1933 L 438,1941" fill="none" stroke="#182232" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Right Escape Hatch Zone (x=472..865) -->
+      <rect x="474" y="1858" width="174" height="24" rx="5" fill="#147A68"/>
+      <text x="561" y="1875" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">ESCAPE HATCH</text>
+      <!-- Mini Wheeled Badge Top-Right -->
+      <g transform="translate(830, 1878)">
+        <circle cx="0" cy="0" r="22" fill="#E4F4F0" stroke="#182232" stroke-width="2"/>
+        <rect x="-11" y="-9" width="22" height="14" rx="3" fill="#F2B705" stroke="#182232" stroke-width="1.8"/>
+        <circle cx="-6" cy="9" r="3.5" fill="#E04F33" stroke="#182232" stroke-width="1.5"/>
+        <circle cx="6" cy="9" r="3.5" fill="#E04F33" stroke="#182232" stroke-width="1.5"/>
+      </g>
+      <text x="474" y="1910" class="f-sans-xb" font-size="19" fill="#147A68">Summon Your 10x Twin!</text>
+      <text x="474" y="1938" class="f-sans-sb" font-size="15" fill="#182232">Ask: "If my boldest inventor twin</text>
+      <text x="474" y="1961" class="f-sans-sb" font-size="15" fill="#182232">started from scratch today, what</text>
+      <text x="474" y="1984" class="f-sans-sb" font-size="15" fill="#182232">wheels would they bolt on?"</text>
+      <text x="474" y="2010" class="f-label" font-size="12.5" fill="#E04F33">QUESTION OLD ASSUMPTIONS</text>
+    </g>
+
+    <!-- TRAP CARD B (Top-Right: x=918..1689, y=1840..2028) -->
+    <g id="trapCardB">
+      <rect x="923" y="1845" width="771" height="186" rx="11" fill="#182232"/>
+      <rect x="918" y="1840" width="771" height="186" rx="11" fill="#FFFDF8" stroke="#182232" stroke-width="3"/>
+      <path d="M 920,1851 Q 920,1842 929,1842 L 1243,1842 L 1243,2024 L 929,2024 Q 920,2024 920,2015 Z" fill="#F2E9D8"/>
+      <rect x="938" y="1858" width="214" height="24" rx="5" fill="#5A6B82"/>
+      <text x="1045" y="1875" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">TRAP 02 · PERMISSION PAUSE</text>
+      <text x="938" y="1912" class="f-serif-b" font-size="21" fill="#182232">Asking "Can I?"</text>
+      <text x="938" y="1938" class="f-serif-b" font-size="21" fill="#182232">&amp; Waiting Around</text>
+      <text x="938" y="1968" class="f-sans" font-size="14.5" fill="#33435B">Waiting to be picked or handed</text>
+      <text x="938" y="1990" class="f-sans" font-size="14.5" fill="#33435B">instructions before you start.</text>
+
+      <line x1="1243" y1="1842" x2="1243" y2="2024" stroke="#182232" stroke-width="2.5"/>
+      <circle cx="1243" cy="1933" r="24" fill="#F2B705" stroke="#182232" stroke-width="2.8"/>
+      <path d="M 1232,1933 L 1252,1933 M 1245,1925 L 1254,1933 L 1245,1941" fill="none" stroke="#182232" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="1281" y="1858" width="174" height="24" rx="5" fill="#1F5EFF"/>
+      <text x="1368" y="1875" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">ESCAPE HATCH</text>
+      <!-- Mini Prototype Blueprint Badge Top-Right -->
+      <g transform="translate(1637, 1878)">
+        <circle cx="0" cy="0" r="22" fill="#E8F0FF" stroke="#182232" stroke-width="2"/>
+        <polygon points="-10,5 12,-7 -2,10" fill="#1F5EFF" stroke="#182232" stroke-width="1.6" stroke-linejoin="round"/>
+        <polygon points="-10,5 12,-7 -5,-3" fill="#FFFDF8" stroke="#182232" stroke-width="1.6" stroke-linejoin="round"/>
+      </g>
+      <text x="1281" y="1910" class="f-sans-xb" font-size="19" fill="#1F5EFF">Build a Safe Prototype First!</text>
+      <text x="1281" y="1938" class="f-sans-sb" font-size="15" fill="#182232">Swap "Can I?" for "How could I test</text>
+      <text x="1281" y="1961" class="f-sans-sb" font-size="15" fill="#182232">this safely?" Sketch v1 first, then</text>
+      <text x="1281" y="1984" class="f-sans-sb" font-size="15" fill="#182232">show people what you built!</text>
+      <text x="1281" y="2010" class="f-label" font-size="12.5" fill="#E04F33">SHOW YOUR PROTOTYPE</text>
+    </g>
+
+    <!-- TRAP CARD C (Bottom-Left: x=111..882, y=2046..2234) -->
+    <g id="trapCardC">
+      <rect x="116" y="2051" width="771" height="186" rx="11" fill="#182232"/>
+      <rect x="111" y="2046" width="771" height="186" rx="11" fill="#FFFDF8" stroke="#182232" stroke-width="3"/>
+      <path d="M 113,2057 Q 113,2048 122,2048 L 436,2048 L 436,2230 L 122,2230 Q 113,2230 113,2221 Z" fill="#F2E9D8"/>
+      <rect x="131" y="2064" width="206" height="24" rx="5" fill="#5A6B82"/>
+      <text x="234" y="2081" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">TRAP 03 · WORRY TORNADO</text>
+      <text x="131" y="2118" class="f-serif-b" font-size="21" fill="#182232">Spinning in</text>
+      <text x="131" y="2144" class="f-serif-b" font-size="21" fill="#182232">"What If?" Loops</text>
+      <text x="131" y="2174" class="f-sans" font-size="14.5" fill="#33435B">Playing scary fail-movies in your</text>
+      <text x="131" y="2196" class="f-sans" font-size="14.5" fill="#33435B">head instead of starting.</text>
+
+      <line x1="436" y1="2048" x2="436" y2="2230" stroke="#182232" stroke-width="2.5"/>
+      <circle cx="436" cy="2139" r="24" fill="#F2B705" stroke="#182232" stroke-width="2.8"/>
+      <path d="M 425,2139 L 445,2139 M 438,2131 L 447,2139 L 438,2147" fill="none" stroke="#182232" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="474" y="2064" width="174" height="24" rx="5" fill="#E04F33"/>
+      <text x="561" y="2081" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">ESCAPE HATCH</text>
+      <!-- Mini Lab Flask Badge Top-Right -->
+      <g transform="translate(830, 2084)">
+        <circle cx="0" cy="0" r="22" fill="#FDECE8" stroke="#182232" stroke-width="2"/>
+        <path d="M -4,-11 L 4,-11 L 4,-4 L 11,9 Q 12,12 8,12 L -8,12 Q -12,12 -11,9 L -4,-4 Z" fill="#F2B705" stroke="#182232" stroke-width="1.8"/>
+        <circle cx="0" cy="-15" r="2" fill="#E04F33"/>
+      </g>
+      <text x="474" y="2116" class="f-sans-xb" font-size="19" fill="#E04F33">Put On Your Scientist Coat!</text>
+      <text x="474" y="2144" class="f-sans-sb" font-size="15" fill="#182232">Worry is a smoke alarm for action.</text>
+      <text x="474" y="2167" class="f-sans-sb" font-size="15" fill="#182232">Scientists never "fail" — every</text>
+      <text x="474" y="2190" class="f-sans-sb" font-size="15" fill="#182232">rough test collects useful clues!</text>
+      <text x="474" y="2216" class="f-label" font-size="12.5" fill="#147A68">TURN DECISIONS INTO LAB TESTS</text>
+    </g>
+
+    <!-- TRAP CARD D (Bottom-Right: x=918..1689, y=2046..2234) -->
+    <g id="trapCardD">
+      <rect x="923" y="2051" width="771" height="186" rx="11" fill="#182232"/>
+      <rect x="918" y="2046" width="771" height="186" rx="11" fill="#FFFDF8" stroke="#182232" stroke-width="3"/>
+      <path d="M 920,2057 Q 920,2048 929,2048 L 1243,2048 L 1243,2230 L 929,2230 Q 920,2230 920,2221 Z" fill="#F2E9D8"/>
+      <rect x="938" y="2064" width="218" height="24" rx="5" fill="#5A6B82"/>
+      <text x="1047" y="2081" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">TRAP 04 · LEVEL-100 FREEZE</text>
+      <text x="938" y="2118" class="f-serif-b" font-size="21" fill="#182232">"It's Way Too</text>
+      <text x="938" y="2144" class="f-serif-b" font-size="21" fill="#182232">Giant to Start!"</text>
+      <text x="938" y="2174" class="f-sans" font-size="14.5" fill="#33435B">Staring from Level 0 up at Boss</text>
+      <text x="938" y="2196" class="f-sans" font-size="14.5" fill="#33435B">Level 100 and giving up.</text>
+
+      <line x1="1243" y1="2048" x2="1243" y2="2230" stroke="#182232" stroke-width="2.5"/>
+      <circle cx="1243" cy="2139" r="24" fill="#F2B705" stroke="#182232" stroke-width="2.8"/>
+      <path d="M 1232,2139 L 1252,2139 M 1245,2131 L 1254,2139 L 1245,2147" fill="none" stroke="#182232" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="1281" y="2064" width="174" height="24" rx="5" fill="#147A68"/>
+      <text x="1368" y="2081" text-anchor="middle" class="f-label" font-size="12" fill="#FFFDF8">ESCAPE HATCH</text>
+      <!-- Mini Stepping Blocks Badge Top-Right -->
+      <g transform="translate(1637, 2084)">
+        <circle cx="0" cy="0" r="22" fill="#E4F4F0" stroke="#182232" stroke-width="2"/>
+        <rect x="-12" y="3" width="7" height="7" fill="#147A68" stroke="#182232" stroke-width="1.4"/>
+        <rect x="-3.5" y="-2" width="7" height="12" fill="#1F5EFF" stroke="#182232" stroke-width="1.4"/>
+        <rect x="5" y="-8" width="7" height="18" fill="#F2B705" stroke="#182232" stroke-width="1.4"/>
+      </g>
+      <text x="1281" y="2116" class="f-sans-xb" font-size="19" fill="#147A68">Shrink It to Video-Game Level 1!</text>
+      <text x="1281" y="2144" class="f-sans-sb" font-size="15" fill="#182232">Every big quest is built out of tiny</text>
+      <text x="1281" y="2167" class="f-sans-sb" font-size="15" fill="#182232">5-minute levels. Write down Step #1</text>
+      <text x="1281" y="2190" class="f-sans-sb" font-size="15" fill="#182232">so small you can't possibly miss!</text>
+      <text x="1281" y="2216" class="f-label" font-size="12.5" fill="#1F5EFF">BEAT LEVEL 1 &#8594; UNLOCK LEVEL 2</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BAND 5: FOOTER COLOPHON & TONIGHT'S MISSION (y = 2250 .. 2300)        -->
+  <!-- ===================================================================== -->
+  <g id="footerColophon">
+    <line x1="111" y1="2252" x2="1689" y2="2252" stroke="#182232" stroke-width="2"/>
+    <rect x="111" y="2263" width="548" height="32" rx="6" fill="#182232"/>
+    <text x="385" y="2284" text-anchor="middle" class="f-label" font-size="13.5" fill="#F2B705">
+      TONIGHT'S QUEST: PICK 1 TINY PUZZLE &amp; RUN EXPERIMENT #1!
+    </text>
+    <text x="1689" y="2284" text-anchor="end" class="f-sans-sb" font-size="15" fill="#33435B">
+      Inspired by &quot;High Agency in 30 Minutes&quot; by George Mack (highagency.com) · Free 18×24″ Print Edition
+    </text>
+  </g>
+</svg>
